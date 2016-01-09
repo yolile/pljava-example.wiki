@@ -50,7 +50,8 @@ cd pljava-packaging/target
 
 tar zxfv pljava.tar.gz
 
-**7. Dentro de la carpeta descomprimida se generan 3 archivos importantes: pljava.jar, pljava.so e install.sql, hay que copiar los archivos pljava.jar y pljava.so dentro de las librerias de postgres
+**7. Dentro de la carpeta descomprimida se generan 3 archivos importantes: pljava.jar, pljava.so e install.sql, hay que copiar los archivos pljava.jar y pljava.so dentro de las librerias de postgres**
+
 sudo cp pljava.jar pljava.so /usr/lib/postgresql/9.3/lib/**
 
 **8. Y el archivo install.sql e unistall.sql dentro de una carpeta cualquiera, en este caso, para ser ordenados:**
