@@ -28,9 +28,11 @@ sudo gedit /etc/postgresql/9.3/main/environment
 
 agregar: JAVA_HOME='/usr/lib/java'
 
-**3. Instalar maven**
+**3. Instalar maven y verificar que se tenga g++**
 
 sudo apt-get install maven
+
+sudo apt-get install g++
 
 **4. Instalar git**
 
